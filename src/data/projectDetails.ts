@@ -181,7 +181,6 @@ export const PROJECT_DETAILS: Record<string, ProjectDetail> = {
           { value: '2.9%', caption: 'click-through rate' },
           { value: '6.1', caption: 'average position' },
         ],
-        note: 'The Trinity Apartments guide has the most impressions at 3,692 but only 14 clicks at 0.38% CTR, position 4.6. That gap is why its title was cut from 63 to 55 characters and its description from 204 to 148, and why the guides now link back to the map and home page.',
       },
       { type: 'heading', text: 'What gets built next' },
       { type: 'p', text: 'Everything is logged, and the data decides what gets built next. Search is compounding, 258 clicks from 8,882 impressions in the first 15 days, and the guides that earn clicks are the ones that get built out next, while progress tracking shows which finds players actually chase. The site grows toward whatever players pay attention to.' },
