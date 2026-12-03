@@ -122,7 +122,7 @@ export const PROJECT_DETAILS: Record<string, ProjectDetail> = {
     slug: 'viextra',
     year: '2026',
     headline: 'VI Extra: a GTA 6 hub with a verified map, live prices, guides, and news',
-    summary: 'GTA 6 hub at viextra.com: an interactive Leonida map with 781 verified finds, edition prices tracked across keyshops, guides players actually read, and a news page, all kept current by an agent that researches and verifies everything before it goes up. No account, no paywall. Launched November 2026. Search is already working: 130 clicks from 4,981 impressions in its first 10 days of search data.',
+    summary: 'GTA 6 hub at viextra.com: an interactive Leonida map with 795 verified finds, edition prices tracked across keyshops, guides players actually read, and a news page, all kept current by an agent that researches and verifies everything before it goes up. No account, no paywall. Launched November 2026. Search is already working: 258 clicks from 8,882 impressions in its first 15 days of search data.',
     details: [
       { label: 'role', value: 'creator' },
       { label: 'stack', value: 'react / typescript / vite / leaflet / tailwind' },
@@ -144,7 +144,7 @@ export const PROJECT_DETAILS: Record<string, ProjectDetail> = {
             title: 'Every find verified before it goes on',
             text: 'The part players come for first.',
             groups: [
-              { label: 'What it holds', items: ['781 verified finds with per-pin evidence', '52 curated pins, placed by hand', 'Real-life photos and addresses on every pin'] },
+              { label: 'What it holds', items: ['795 verified finds with per-pin evidence', '66 curated pins, placed by hand', 'Real-life photos and addresses on every pin'] },
               { label: 'Progress', items: ['Mark places found as you explore', 'Region guides for every part of Leonida'] },
             ],
           },
@@ -174,17 +174,17 @@ export const PROJECT_DETAILS: Record<string, ProjectDetail> = {
       { type: 'list', items: ['Leaflet map with clustered pins, built on the same coordinate data as the base map, so every pin lands exactly where the game puts it.', 'An agent keeps the site current: it researches new finds, verifies them, and places the pins itself. It is not a script copying a feed.', 'The editions page tracks prices across keyshops, so players can see the best deal instead of the sticker price.', 'Player submissions at /submit, screenshot required, with no backend, no account, and no paywall anywhere on the site.', 'SEO is built in, not bolted on: custom domain and Search Console, a 79-page sitemap, redirects when guide URLs moved, and a dead-link audit of 620 internal links with zero dead.'] },
       {
         type: 'results',
-        label: 'Google Search Console, Nov 17–26, 2026 (first 10 days of search data)',
+        label: 'Google Search Console, Nov 17–Dec 1, 2026 (first 15 days of search data)',
         stats: [
-          { value: '130', caption: 'clicks, 123 of them from the Strange Totem guide' },
-          { value: '4,981', caption: 'impressions, up from 3,049 three days earlier' },
-          { value: '2.6%', caption: 'click-through rate' },
-          { value: '5.5', caption: 'average position' },
+          { value: '258', caption: 'clicks' },
+          { value: '8,882', caption: 'impressions, up from 4,981 five days earlier' },
+          { value: '2.9%', caption: 'click-through rate' },
+          { value: '6.1', caption: 'average position' },
         ],
-        note: 'The Trinity Apartments guide has the most impressions at 2,554 but only 5 clicks at 0.2% CTR, position 4.0. That gap is why its title was cut from 63 to 55 characters and its description from 204 to 148, and why the guides now link back to the map and home page.',
+        note: 'The Trinity Apartments guide has the most impressions at 3,692 but only 14 clicks at 0.38% CTR, position 4.6. That gap is why its title was cut from 63 to 55 characters and its description from 204 to 148, and why the guides now link back to the map and home page.',
       },
       { type: 'heading', text: 'What gets built next' },
-      { type: 'p', text: 'Everything is logged, and the data decides what gets built next. The Strange Totem guide pulling 123 of 130 clicks is why more guides like it are coming, and progress tracking shows which finds players actually chase. The site grows toward whatever players pay attention to.' },
+      { type: 'p', text: 'Everything is logged, and the data decides what gets built next. Search is compounding, 258 clicks from 8,882 impressions in the first 15 days, and the guides that earn clicks are the ones that get built out next, while progress tracking shows which finds players actually chase. The site grows toward whatever players pay attention to.' },
     ],
   },
   'syllabus-sync': {
