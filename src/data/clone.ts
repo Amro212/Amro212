@@ -91,7 +91,7 @@ export const PROJECTS: CloneProject[] = [
     href: 'https://kareer.itsamro.me/',
     external: true,
     slug: 'kareer',
-    media: { type: 'image', src: KAREER_CARD_IMG, alt: 'Kareer logo' },
+    media: { type: 'video', poster: KAREER_CARD_IMG, mp4: '/kareer-demo-v7-card.mp4' },
   },
   {
     title: 'Syllabus Sync',
