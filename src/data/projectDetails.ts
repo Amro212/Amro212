@@ -45,7 +45,7 @@ export const PROJECT_DETAILS: Record<string, ProjectDetail> = {
     slug: 'kareer',
     year: '2025–2026',
     headline: 'Kareer: a browser extension that fills in job applications from a resume',
-    summary: 'Browser extension that fills in job applications from a resume, with a clear label for what was verified, saved, or guessed. Local-first with zero telemetry and no external backend, with dedicated adapters for Ashby, Greenhouse, Lever, and Workday. Open source, 640+ unit tests passing.',
+    summary: 'Browser extension that fills in job applications from a resume, with a clear label for what was verified, saved, or guessed. Local-first with zero telemetry and no external backend, with dedicated adapters for Ashby, Greenhouse, Lever, SmartRecruiters, and Workday. Open source, 723 unit tests passing.',
     details: [
       { label: 'role', value: 'creator' },
       { label: 'stack', value: 'javascript / typescript' },
@@ -100,13 +100,13 @@ export const PROJECT_DETAILS: Record<string, ProjectDetail> = {
       },
       { type: 'glass', text: 'Every filled value carries a clear label: **verified, saved, inferred, guessed, or unresolved**, so you always know what came from your resume and what was guessed.' },
       { type: 'heading', text: 'How it works' },
-      { type: 'list', items: ['Dedicated adapters for Ashby, Greenhouse, Lever, and Workday, plus a generic fallback for other forms.', 'Three-tier resolution: deterministic profile fields first, then exact saved answers for repeat questions, then a contextual AI fallback.', 'Bring your own key via OpenRouter, so you use the model of your choice. The API key is isolated in sandboxed extension storage and never exposed to page scripts.', 'Local-first with zero telemetry and no external backend. Everything runs in the browser.'] },
+      { type: 'list', items: ['Dedicated adapters for Ashby, Greenhouse, Lever, SmartRecruiters, and Workday, plus a generic fallback for other forms.', 'Three-tier resolution: deterministic profile fields first, then exact saved answers for repeat questions, then a contextual AI fallback.', 'Bring your own key via OpenRouter, so you use the model of your choice. The API key is isolated in sandboxed extension storage and never exposed to page scripts.', 'Local-first with zero telemetry and no external backend. Everything runs in the browser.'] },
       {
         type: 'results',
         label: 'What it ships with',
         stats: [
-          { value: '640+', caption: 'unit tests passing (646 as of PR #12)' },
-          { value: '4', caption: 'dedicated ATS adapters: Ashby, Greenhouse, Lever, Workday' },
+          { value: '723', caption: 'unit tests passing' },
+          { value: '5', caption: 'dedicated ATS adapters: Ashby, Greenhouse, Lever, SmartRecruiters, Workday' },
           { value: '0', caption: 'telemetry, no external backend' },
         ],
       },
