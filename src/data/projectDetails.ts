@@ -45,7 +45,7 @@ export const PROJECT_DETAILS: Record<string, ProjectDetail> = {
     slug: 'kareer',
     year: '2025–2026',
     headline: 'Kareer: a browser extension that fills in job applications from a resume',
-    summary: 'Browser extension that fills in job applications from a resume, with a clear label for what was verified, saved, or guessed. Local-first with zero telemetry and no external backend, with dedicated adapters for Ashby, Greenhouse, Lever, and Workday. Open source, 640+ unit tests passing.',
+    summary: 'Browser extension that fills in job applications from a resume, with a clear label for what was verified, saved, or guessed. Local-first with zero telemetry and no external backend, with dedicated adapters for Ashby, Greenhouse, Lever, and Workday. Open source, 723 unit tests passing.',
     details: [
       { label: 'role', value: 'creator' },
       { label: 'stack', value: 'javascript / typescript' },
@@ -105,7 +105,7 @@ export const PROJECT_DETAILS: Record<string, ProjectDetail> = {
         type: 'results',
         label: 'What it ships with',
         stats: [
-          { value: '640+', caption: 'unit tests passing (646 as of PR #12)' },
+          { value: '723', caption: 'unit tests passing' },
           { value: '4', caption: 'dedicated ATS adapters: Ashby, Greenhouse, Lever, Workday' },
           { value: '0', caption: 'telemetry, no external backend' },
         ],
