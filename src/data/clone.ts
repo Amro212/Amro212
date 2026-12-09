@@ -134,7 +134,7 @@ export const PROJECTS: CloneProject[] = [
     media: {
       type: 'video',
       poster: 'https://www.legend.guru/gallery/Large_group_photo_of_children_families_and_supporters_at_the_new_school.jpeg',
-      mp4: 'https://www.legend.guru/gallery/Front_view_of_the_newly_opened_school_building_with_students_in_the_courtyard.mp4',
+      mp4: 'https://www.legend.guru/gallery/Children_gathered_outside_the_school_during_the_opening_celebration.mp4',
     },
   },
 ];
