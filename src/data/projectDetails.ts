@@ -122,7 +122,7 @@ export const PROJECT_DETAILS: Record<string, ProjectDetail> = {
     slug: 'viextra',
     year: '2026',
     headline: 'VI Extra: a GTA 6 hub with a verified map, live prices, guides, and news',
-    summary: 'GTA 6 hub at viextra.com: an interactive Leonida map with 795 verified finds, edition prices tracked across keyshops, guides players actually read, and a news page, all kept current by an agent that researches and verifies everything before it goes up. No account, no paywall. Launched November 2026. Search is already working: 258 clicks from 8,882 impressions in its first 15 days of search data.',
+    summary: 'GTA 6 hub at viextra.com: an interactive Leonida map with 2,216 trackable places, edition prices tracked across keyshops, guides players actually read, and a news page, all kept current by an agent that researches and verifies everything before it goes up. No account, no paywall. Launched November 2026. Search is already working: 298 clicks from 11,150 impressions in its first month of search data.',
     details: [
       { label: 'role', value: 'creator' },
       { label: 'stack', value: 'react / typescript / vite / leaflet / tailwind' },
@@ -144,7 +144,7 @@ export const PROJECT_DETAILS: Record<string, ProjectDetail> = {
             title: 'Every find verified before it goes on',
             text: 'The part players come for first.',
             groups: [
-              { label: 'What it holds', items: ['795 verified finds with per-pin evidence', '66 curated pins, placed by hand', 'Real-life photos and addresses on every pin'] },
+              { label: 'What it holds', items: ['2,216 trackable places across Leonida', '70 curated pins, placed by hand with per-pin evidence', 'Real-life photos and addresses on every pin'] },
               { label: 'Progress', items: ['Mark places found as you explore', 'Region guides for every part of Leonida'] },
             ],
           },
@@ -154,7 +154,7 @@ export const PROJECT_DETAILS: Record<string, ProjectDetail> = {
             text: 'The map is the main thing, but it is not the whole site.',
             groups: [
               { label: 'Around the game', items: ['News page, updated as stories break', 'Edition prices tracked across keyshops', 'Guides players actually read, like Strange Totem'] },
-              { label: 'For players', items: ['48 news stories on the news page', 'Submit your own finds with a screenshot', 'No account, no paywall, no backend'] },
+              { label: 'For players', items: ['128 news stories on the news page', 'Submit your own finds with a screenshot', 'No account, no paywall, no backend'] },
             ],
           },
         ],
@@ -171,19 +171,19 @@ export const PROJECT_DETAILS: Record<string, ProjectDetail> = {
       },
       { type: 'glass', text: 'VI Extra alone is a brand nobody searches for. Titles and meta have to carry the searchable phrases, like GTA 6 Map, or the page never gets clicked even when it ranks.' },
       { type: 'heading', text: 'How it stays current' },
-      { type: 'list', items: ['Leaflet map with clustered pins, built on the same coordinate data as the base map, so every pin lands exactly where the game puts it.', 'An agent keeps the site current: it researches new finds, verifies them, and places the pins itself. It is not a script copying a feed.', 'The editions page tracks prices across keyshops, so players can see the best deal instead of the sticker price.', 'Player submissions at /submit, screenshot required, with no backend, no account, and no paywall anywhere on the site.', 'SEO is built in, not bolted on: custom domain and Search Console, a 79-page sitemap, redirects when guide URLs moved, and a dead-link audit of 620 internal links with zero dead.'] },
+      { type: 'list', items: ['Leaflet map with clustered pins, built on the same coordinate data as the base map, so every pin lands exactly where the game puts it.', 'An agent keeps the site current: it researches new finds, verifies them, and places the pins itself. It is not a script copying a feed.', 'The editions page tracks prices across keyshops, so players can see the best deal instead of the sticker price.', 'Player submissions at /submit, screenshot required, with no backend, no account, and no paywall anywhere on the site.', 'SEO is built in, not bolted on: custom domain and Search Console, a 154-page sitemap, redirects when guide URLs moved, and a dead-link audit of 620 internal links with zero dead.'] },
       {
         type: 'results',
-        label: 'Google Search Console, Nov 17–Dec 1, 2026 (first 15 days of search data)',
+        label: 'Google Search Console, Nov 21–Dec 18, 2026 (first month of search data)',
         stats: [
-          { value: '258', caption: 'clicks' },
-          { value: '8,882', caption: 'impressions, up from 4,981 five days earlier' },
-          { value: '2.9%', caption: 'click-through rate' },
-          { value: '6.1', caption: 'average position' },
+          { value: '298', caption: 'clicks' },
+          { value: '11,150', caption: 'impressions' },
+          { value: '2.7%', caption: 'click-through rate' },
+          { value: '7.0', caption: 'average position' },
         ],
       },
       { type: 'heading', text: 'What gets built next' },
-      { type: 'p', text: 'Everything is logged, and the data decides what gets built next. Search is compounding, 258 clicks from 8,882 impressions in the first 15 days, and the guides that earn clicks are the ones that get built out next, while progress tracking shows which finds players actually chase. The site grows toward whatever players pay attention to.' },
+      { type: 'p', text: 'Everything is logged, and the data decides what gets built next. 298 clicks from 11,150 impressions in the first month, and the guides that earn clicks are the ones that get built out next, while progress tracking shows which finds players actually chase. The site grows toward whatever players pay attention to.' },
     ],
   },
   'syllabus-sync': {
