@@ -88,7 +88,7 @@ export const PROJECTS: CloneProject[] = [
   {
     title: 'Kareer',
     kind: 'Open Source',
-    href: 'https://kareer.itsamro.me/',
+    href: 'https://kareer.cc/',
     external: true,
     slug: 'kareer',
     media: { type: 'video', poster: KAREER_CARD_IMG, mp4: '/kareer-demo-v7-card.mp4' },

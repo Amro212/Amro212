@@ -20,7 +20,7 @@ I build tools that take the boring work off your plate, and I like showing peopl
 
 ### Currently building
 
-**[Kareer](https://kareer.itsamro.me/)** — a browser extension that fills in job applications from a resume. Local-first, zero telemetry, no backend. Adapters for Ashby, Greenhouse, Lever, and Workday. 640+ tests, MIT open source.
+**[Kareer](https://kareer.cc/)** — a browser extension that fills in job applications from a resume. Local-first, zero telemetry, no backend. Adapters for Ashby, Greenhouse, Lever, and Workday. 640+ tests, MIT open source.
 
 ### Also built
 
