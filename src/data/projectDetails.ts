@@ -45,15 +45,28 @@ export const PROJECT_DETAILS: Record<string, ProjectDetail> = {
     slug: 'kareer',
     year: '2025–2026',
     headline: 'Kareer: a browser extension that fills in job applications from a resume',
-    summary: 'Browser extension that fills in job applications from a resume, with a clear label for what was verified, saved, or guessed. Local-first with zero telemetry and no external backend, with dedicated adapters for Ashby, Greenhouse, Lever, SmartRecruiters, and Workday. Open source, 723 unit tests passing.',
+    summary: '790 installs in the last month, up 547% on the period before, about 27 new installs a day. Browser extension that fills in job applications from a resume, with a clear label for what was verified, saved, or guessed. Local-first with zero telemetry and no external backend, with dedicated adapters for Ashby, Greenhouse, Lever, SmartRecruiters, and Workday. Open source, 723 unit tests passing.',
     details: [
       { label: 'role', value: 'creator' },
+      { label: 'installs', value: '790 last month, +547%' },
       { label: 'stack', value: 'javascript / typescript' },
       { label: 'platform', value: 'chrome, firefox, tampermonkey' },
       { label: 'license', value: 'mit, open source' },
     ],
     mediaBase: 'https://kareer.cc',
     story: [
+      { type: 'heading', text: 'People actually use it' },
+      {
+        type: 'results',
+        label: 'Chrome Web Store installs, December 2026',
+        stats: [
+          { value: '790', caption: 'Installs in the last month' },
+          { value: '+547%', caption: 'Growth vs the previous period' },
+          { value: '27', caption: 'New installs a day on average' },
+        ],
+      },
+      { type: 'image', src: '/kareer-installs.png', alt: 'Chrome Web Store developer dashboard showing 790 Kareer installs in December 2026, up 547.54% compared to the previous period, holding around 25 to 30 installs a day' },
+      { type: 'p', text: 'Chrome Web Store developer dashboard, December 2026.' },
       { type: 'heading', text: 'Why I built it' },
       { type: 'p', text: 'Applying to jobs means typing the same resume details into form after form. I built Kareer to take that repetition off the job seeker, so an application takes seconds instead of another round of copy-pasting.' },
       {
