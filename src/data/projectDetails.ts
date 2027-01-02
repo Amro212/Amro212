@@ -60,13 +60,13 @@ export const PROJECT_DETAILS: Record<string, ProjectDetail> = {
         type: 'results',
         label: 'Chrome Web Store installs, December 2026',
         stats: [
-          { value: '790', caption: 'installs in the last month' },
-          { value: '+547%', caption: 'growth vs the previous period' },
-          { value: '27', caption: 'new installs a day on average' },
+          { value: '790', caption: 'Installs in the last month' },
+          { value: '+547%', caption: 'Growth vs the previous period' },
+          { value: '27', caption: 'New installs a day on average' },
         ],
       },
       { type: 'image', src: '/kareer-installs.png', alt: 'Chrome Web Store developer dashboard showing 790 Kareer installs in December 2026, up 547.54% compared to the previous period, holding around 25 to 30 installs a day' },
-      { type: 'label', text: 'Straight from the Chrome Web Store developer dashboard. No ads, no launch post, just people finding it and keeping it.' },
+      { type: 'p', text: 'Chrome Web Store developer dashboard, December 2026.' },
       { type: 'heading', text: 'Why I built it' },
       { type: 'p', text: 'Applying to jobs means typing the same resume details into form after form. I built Kareer to take that repetition off the job seeker, so an application takes seconds instead of another round of copy-pasting.' },
       {
